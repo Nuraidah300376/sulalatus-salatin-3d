@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sulalatus Salatin 3D: Misi Kesultanan Melayu Melaka</title>
+  <script type="module" crossorigin src="/assets/index-COFGcClF.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DoCSzYVs.css">
+</head>
+<body>
+<canvas id="world"></canvas>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4V19Q7 18 12 21Q17 18 22 19V4Q16 3 12 6V21"/></symbol>
+<symbol id="keys" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="2"/><path d="M5 9h.2M10 9h.2M14 9h.2M19 9h.2M5 12h.2M10 12h.2M14 12h.2M19 12h.2M8 15.5h8"/></symbol>
+</defs></svg>
+<section id="home">
+<div class="brand"><svg><use href="#book"/></svg> KMK <i></i> Tingkatan 6 <i></i> Semester 2</div>
+<main>
+<svg class="crest" viewBox="0 0 320 68" aria-hidden="true">
+<g id="wing"><path d="M153 61H38l-6-4-6 4 6 4 6-4M22 61H0M72 57q36-3 52-15t13-1q-6 7-8 0M104 57q18-4 26-9t17 9M118 57q15-7 20 0M148 48Q119 19 157 7Q140 23 148 48Z"/><path fill="currentColor" d="M135 34Q103 56 82 48q14 0 28-9t25-5M110 35Q88 47 79 43q14-10 31-8M124 28q-20-13-31 2 12-8 20 0Z"/></g>
+<use href="#wing" transform="translate(320) scale(-1 1)"/>
+<path fill="currentColor" d="M160 12q-18 21 0 40 18-19 0-40M160 53l7 8-7 7-7-7Z"/></svg>
+<h1>Sulalatus<br>Salatin <em>3D</em></h1>
+<h2>Misi Kesultanan Melayu Melaka</h2>
+<button id="start"><span>▶</span> Mulakan Pengembaraan</button>
+<button id="guide"><svg><use href="#keys"/></svg>Panduan Kawalan</button>
+</main>
+<footer>Pembangunan dalam Karya Agung</footer>
+</section>
+<div id="hud" hidden><div id="place"></div><canvas width="320" height="320" id="map"></canvas></div>
+<nav><button id="pause" hidden aria-label="Jeda" title="Jeda">Ⅱ</button><button id="full" aria-label="Skrin penuh" title="Skrin penuh"><svg><use href="#expand"/></svg></button></nav>
+<dialog><h3></h3><div id="instructions">
+<p><kbd>W A S D</kbd> Bergerak</p><p><kbd>Shift</kbd> Berlari</p><p><kbd>Space</kbd> Melompat</p><p><kbd>Tetikus</kbd> Seret untuk memutar kamera</p><p><kbd>R</kbd> Kembali ke titik mula</p><p><kbd>Esc</kbd> Jeda atau sambung</p>
+</div><button id="back">Kembali</button><button id="menu">Ke Menu Utama</button></dialog></body></html>
